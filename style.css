@@ -1,0 +1,131 @@
+body{
+    background-color: rgb(61, 3, 116);
+    color: white;
+}
+
+.con{ 
+    align-items: center;
+    justify-content: center;
+    margin-left: 500px;
+    margin-top: 100px;
+    width: 500px;
+    height: 500px;
+    background-color: rgb(79, 3, 150);
+    border-radius: 30px;
+    box-shadow: rgb(0, 0, 5);
+      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                box-shadow 0.4s ease;
+}
+
+.con:hover{
+       transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5),
+                0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card{
+    align-items: center;
+    justify-content: center;
+    margin-left: 150px;
+    padding-top: 50px;
+}
+
+
+.input1{
+    width: 200px;
+    height: 30px;
+    border-radius: 6px;
+    border: none;
+    align-items: center;
+     transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                box-shadow 0.4s ease;
+                text-indent: 10px;
+}
+
+.input1:hover{
+     transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5),
+                0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.input2{
+    margin-top: 20px;
+    width: 200px;
+    height: 30px;
+    border-radius: 6px;
+    border: none;
+    align-items: center;
+     transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                box-shadow 0.4s ease;
+                text-indent: 10px;
+}
+
+.input2:hover{
+     transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5),
+                0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+
+.input3{
+     margin-top: 20px;
+    width: 200px;
+    height: 30px;
+    border-radius: 6px;
+    border: none;
+    align-items: center;
+     transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                box-shadow 0.4s ease;
+                text-indent: 10px;
+}
+
+
+.input3:hover{
+     transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5),
+                0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.symbt{
+    margin-top: 20px;
+    width: 70px;
+    height: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid rgb(87, 2, 87);
+    margin-left: 60px;
+      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+                box-shadow 0.4s ease;
+}
+
+.symbt:hover{
+       transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5),
+                0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.wlcm{
+    margin-left: 30px;
+}
+
+
+@media (max-width: 768px) {
+    .con{
+       margin-left: 5px;
+       width: 360px;
+       height: 600px;
+    }
+
+    .card{
+        margin-left: 90px;
+        margin-top: 20px;
+    }
+}
+
+
+
+
+
+
